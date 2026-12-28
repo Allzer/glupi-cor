@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "group_id": "g-0123456789abcdef0123456789abcdef",
+  "device_id": "d-0123456789abcdef",
+  "device_name": "work-fedora",
+  "profile": "glupi",
+  "profile_dir": "/home/user/.hermes/profiles/glupi",
+  "skills_roots": [
+    "/home/user/Github/neural_network_brain"
+  ],
+  "create_dir": "/home/user/Github/neural_network_brain",
+  "external_dirs": [
+    "/home/user/Github/neural_network_brain"
+  ],
+  "remote_url": "https://git.example.invalid/owner/private-sync.git",
+  "scope": {
+    "skills": [
+      {
+        "id": "duo",
+        "root_index": 0,
+        "rel_dir": "duo",
+        "files": [
+          "SKILL.md"
+        ],
+        "scripts": []
+      }
+    ],
+    "soul": false,
+    "user_memory": true,
+    "agent_memory": false
+  },
+  "pending_detach": [],
+  "keychain_consent": false,
+  "created_at_utc": "2026-12-28T00:00:00Z",
+  "hermes_version": "Hermes Agent v1.0.8 (test) · stable",
+  "platform": "linux"
+}
